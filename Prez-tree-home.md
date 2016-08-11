@@ -1,3 +1,4 @@
 Welcome to the Prez-tree wiki!
 
-Attempt at underingstanding neural networks and intregration
+Attempt at understanding neural networks and integration
+Slow special growth is always better than no growth.
